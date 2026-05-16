@@ -1,0 +1,711 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anti-Drug Awareness | Choose Life</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- ============================================================
+       POPUP MODAL â€“ Page Load
+  ============================================================ -->
+  <div class="modal fade" id="welcomeModal" tabindex="-1" aria-hidden="true" data-bs-backdrop="static">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content popup-card">
+        <div class="modal-body text-center p-5">
+          <div class="popup-pulse mb-3">
+            <i class="fa-solid fa-shield-heart fa-3x"></i>
+          </div>
+          <h2 class="popup-title">STAY DRUG FREE</h2>
+          <p class="popup-sub">Your life is worth more than any high.<br/>Make the choice that matters.</p>
+          <div class="popup-ribbon my-4"></div>
+          <p class="popup-msg">This website is dedicated to spreading awareness about the dangers of drug abuse and empowering communities to say <strong>NO</strong>.</p>
+          <button type="button" class="btn btn-popup mt-2" data-bs-dismiss="modal">
+            I Choose Life &nbsp;<i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand brand-logo" href="#home">
+        <i class="fa-solid fa-ribbon me-2"></i>AWARE<span>NESS</span>
+      </a>
+      <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navMenu">
+        <ul class="navbar-nav ms-auto gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#effects">Effects</a></li>
+          <li class="nav-item"><a class="nav-link" href="#statistics">Stats</a></li>
+          <li class="nav-item"><a class="nav-link" href="#prevention">Prevention</a></li>
+          <li class="nav-item"><a class="nav-link" href="#testimonials">Stories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#help">Help</a></li>
+          <li class="nav-item"><a class="nav-link nav-contact-btn" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero-section" id="home">
+    <div class="hero-overlay"></div>
+    <!--  <div class="hero-particles" id="particles"></div> -->
+    <div class="container hero-content text-center">
+      <div class="hero-badge reveal-up">NATIONAL DRUG AWARENESS CAMPAIGN</div>
+      <h1 class="hero-headline reveal-up" style="animation-delay:.15s">
+        SAY NO <span class="hero-accent">TO DRUGS</span><br/>CHOOSE LIFE
+      </h1>
+      <p class="hero-sub reveal-up" style="animation-delay:.3s">
+        Every choice shapes your future. Break the cycle and protect yourself,<br class="d-none d-md-block"/> your family, and your community.
+      </p>
+      <div class="d-flex flex-wrap gap-3 justify-content-center reveal-up" style="animation-delay:.45s">
+        <a href="#about" class="btn btn-hero-primary">Learn More &nbsp;<i class="fa-solid fa-arrow-down"></i></a>
+        <a href="#help" class="btn btn-hero-outline">Get Help Now &nbsp;<i class="fa-solid fa-phone"></i></a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>SCROLL</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TICKER STRIP
+  ============================================================ -->
+  <div class="ticker-strip">
+    <div class="ticker-inner">
+      <span>DRUG-FREE INDIA &nbsp; &nbsp;</span>
+      <span>SAY NO TO DRUGS &nbsp; &nbsp;</span>
+      <span>BREAK THE CHAIN &nbsp; &nbsp;</span>
+      <span>CHOOSE LIFE &nbsp; &nbsp;</span>
+      <span>PROTECT YOUR FUTURE &nbsp; &nbsp;</span>
+      <span>SPREAD AWARENESS &nbsp; &nbsp;</span>
+      <span>YOU ARE NOT ALONE &nbsp; &nbsp;</span>
+      <span>DRUG-FREE INDIA &nbsp;     &nbsp;</span>
+      <span>SAY NO TO DRUGS &nbsp; &nbsp;</span>
+      <span>BREAK THE CHAIN &nbsp; &nbsp;</span>
+      <span>CHOOSE LIFE &nbsp; &nbsp;</span>
+      <span>PROTECT YOUR FUTURE &nbsp; &nbsp;</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       ABOUT SECTION
+  ============================================================ -->
+  <section class="section-dark" id="about">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">WHAT IS DRUG ABUSE?</span>
+        <h2 class="section-title">Understanding the <span class="text-accent">Crisis</span></h2>
+        <div class="title-divider"></div>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-lg-6 reveal-left">
+          <p class="about-lead">
+            Drug abuse is the repeated use of substances and legal or illegal and in ways that harm the user and society. It destroys families, derails careers, and claims millions of lives every year.
+          </p>
+          <p class="about-body">
+            Addiction is not a moral failing; it is a complex brain disorder influenced by genetic, social, and environmental factors. Yet, it is preventable and treatable with the right support and awareness.
+          </p>
+          <ul class="about-list mt-3">
+            <li><i class="fa-solid fa-circle-xmark text-danger me-2"></i>Over <strong>35 million people</strong> worldwide suffer from drug use disorders.</li>
+            <li><i class="fa-solid fa-circle-xmark text-danger me-2"></i>India alone has <strong>16 crore+</strong> alcohol users and <strong>3 crore+</strong> cannabis users.</li>
+            <li><i class="fa-solid fa-circle-xmark text-danger me-2"></i>Youth aged 15 and 25 are the <strong>most vulnerable</strong> demographic.</li>
+          </ul>
+        </div>
+        <div class="col-lg-6 reveal-right">
+          <div class="row g-3">
+            <div class="col-sm-6">
+              <div class="about-card">
+                <i class="fa-solid fa-brain fa-2x text-warning mb-3"></i>
+                <h5>Brain Rewiring</h5>
+                <p>Drugs hijack the brain's reward system, making natural pleasures feel dull.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="about-card">
+                <i class="fa-solid fa-users-slash fa-2x text-danger mb-3"></i>
+                <h5>Social Decay</h5>
+                <p>Addiction erodes trust, breaks families, and isolates individuals from communities.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="about-card">
+                <i class="fa-solid fa-indian-rupee-sign fa-2x text-warning mb-3"></i>
+                <h5>Economic Drain</h5>
+                <p>Drug abuse costs India â‚¹1 lakh crore+ annually in healthcare and lost productivity.</p>
+              </div>
+            </div>
+            <div class="col-sm-6">
+              <div class="about-card">
+                <i class="fa-solid fa-heart-pulse fa-2x text-danger mb-3"></i>
+                <h5>Health Crisis</h5>
+                <p>Overdose deaths have surged globally and with one death every 3 minutes.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EFFECTS SECTION
+  ============================================================ -->
+  <section class="section-mid" id="effects">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">THE IMPACT</span>
+        <h2 class="section-title">Effects of <span class="text-danger">Drug Abuse</span></h2>
+        <div class="title-divider"></div>
+      </div>
+      <div class="row g-4 mt-2">
+
+        <!-- Physical -->
+        <div class="col-lg-4 col-md-6 reveal-up" style="animation-delay:.1s">
+          <div class="effect-card effect-physical h-100">
+            <div class="effect-icon-wrap">
+              <i class="fa-solid fa-person-falling-burst"></i>
+            </div>
+            <h4 class="effect-title">Physical Effects</h4>
+            <ul class="effect-list">
+              <li>Organ failure (liver, kidneys, heart)</li>
+              <li>Severe malnutrition & weight loss</li>
+              <li>Weakened immune system</li>
+              <li>Chronic respiratory problems</li>
+              <li>Risk of HIV/AIDS & Hepatitis</li>
+              <li>Stroke and cardiovascular disease</li>
+              <li>Premature aging & skin damage</li>
+            </ul>
+            <div class="effect-footer">Physical Harm</div>
+          </div>
+        </div>
+
+        <!-- Mental -->
+        <div class="col-lg-4 col-md-6 reveal-up" style="animation-delay:.2s">
+          <div class="effect-card effect-mental h-100">
+            <div class="effect-icon-wrap">
+              <i class="fa-solid fa-brain"></i>
+            </div>
+            <h4 class="effect-title">Mental Effects</h4>
+            <ul class="effect-list">
+              <li>Anxiety, depression & mood swings</li>
+              <li>Paranoia and hallucinations</li>
+              <li>Memory loss & cognitive decline</li>
+              <li>Psychosis and schizophrenia triggers</li>
+              <li>Suicidal thoughts & self-harm</li>
+              <li>Loss of motivation & drive</li>
+              <li>Inability to focus or learn</li>
+            </ul>
+            <div class="effect-footer">Mental Harm</div>
+          </div>
+        </div>
+
+        <!-- Social -->
+        <div class="col-lg-4 col-md-12 reveal-up" style="animation-delay:.3s">
+          <div class="effect-card effect-social h-100">
+            <div class="effect-icon-wrap">
+              <i class="fa-solid fa-people-group"></i>
+            </div>
+            <h4 class="effect-title">Social Effects</h4>
+            <ul class="effect-list">
+              <li>Family breakdown & domestic violence</li>
+              <li>Loss of employment & career</li>
+              <li>Criminal activity & imprisonment</li>
+              <li>Social isolation & rejection</li>
+              <li>Financial ruin & homelessness</li>
+              <li>Negative influence on children</li>
+              <li>Community crime increase</li>
+            </ul>
+            <div class="effect-footer">Social Harm</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       STATISTICS SECTION
+  ============================================================ -->
+  <section class="section-stats" id="statistics">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">THE NUMBERS</span>
+        <h2 class="section-title">The Scale of the <span class="text-warning">Problem</span></h2>
+        <div class="title-divider"></div>
+        <p class="stats-intro">
+          Drug abuse affects real people, real families, and real communities. These numbers give a simple picture of why awareness and early support matter.
+        </p>
+      </div>
+
+      <div class="row g-3 mt-3 text-center">
+        <div class="col-6 col-lg-3 reveal-up" style="animation-delay:.1s">
+          <div class="stat-card">
+            <div class="stat-number" data-target="296000000">0</div>
+            <div class="stat-label">People use drugs globally</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-up" style="animation-delay:.2s">
+          <div class="stat-card">
+            <div class="stat-number" data-target="600000">0</div>
+            <div class="stat-label">Drug-related deaths each year</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-up" style="animation-delay:.3s">
+          <div class="stat-card">
+            <div class="stat-number" data-target="13000000">0</div>
+            <div class="stat-label">Young people affected in India</div>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal-up" style="animation-delay:.4s">
+          <div class="stat-card">
+            <div class="stat-number" data-target="35000000">0</div>
+            <div class="stat-label">People need treatment</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-note reveal-up" style="animation-delay:.2s">
+        <strong>Important:</strong> Behind every statistic is a person who can be helped with care, treatment, and support from family and community.
+      </div>
+    </div>
+  </section>
+  <!-- ============================================================
+       PREVENTION SECTION
+  ============================================================ -->
+  <section class="section-dark" id="prevention">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">TAKE ACTION</span>
+        <h2 class="section-title">Prevention <span class="text-accent">Tips</span></h2>
+        <div class="title-divider"></div>
+      </div>
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-4 reveal-up" style="animation-delay:.05s">
+          <div class="prev-card">
+            <div class="prev-num">01</div>
+            <i class="fa-solid fa-user-graduate fa-2x text-warning mb-3"></i>
+            <h5>Education & Awareness</h5>
+            <p>Teach the facts about drugs in schools and homes. Knowledge is the first line of defence.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal-up" style="animation-delay:.1s">
+          <div class="prev-card">
+            <div class="prev-num">02</div>
+            <i class="fa-solid fa-people-arrows fa-2x text-warning mb-3"></i>
+            <h5>Strong Social Bonds</h5>
+            <p>Foster connections with positive peers, family, and mentors who reinforce healthy choices.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal-up" style="animation-delay:.15s">
+          <div class="prev-card">
+            <div class="prev-num">03</div>
+            <i class="fa-solid fa-dumbbell fa-2x text-warning mb-3"></i>
+            <h5>Sports & Fitness</h5>
+            <p>Channel energy into sports, fitness and creative activities that build confidence naturally.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal-up" style="animation-delay:.2s">
+          <div class="prev-card">
+            <div class="prev-num">04</div>
+            <i class="fa-solid fa-comments fa-2x text-warning mb-3"></i>
+            <h5>Open Communication</h5>
+            <p>Create safe spaces for youth to discuss pressures and emotions without fear of judgement.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal-up" style="animation-delay:.25s">
+          <div class="prev-card">
+            <div class="prev-num">05</div>
+            <i class="fa-solid fa-hand-fist fa-2x text-warning mb-3"></i>
+            <h5>Peer Pressure Resistance</h5>
+            <p>Train young people to recognise, refuse and walk away from dangerous social situations.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal-up" style="animation-delay:.3s">
+          <div class="prev-card">
+            <div class="prev-num">06</div>
+            <i class="fa-solid fa-stethoscope fa-2x text-warning mb-3"></i>
+            <h5>Mental Health Support</h5>
+            <p>Seek professional help early. Treating anxiety and depression reduces addiction risk significantly.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS SECTION
+  ============================================================ -->
+  <section class="section-mid" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">REAL STORIES</span>
+        <h2 class="section-title">Voices of <span class="text-accent">Recovery</span></h2>
+        <div class="title-divider"></div>
+      </div>
+      <div id="testimonialCarousel" class="carousel slide mt-5 reveal-up" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <div class="carousel-item active">
+            <div class="testi-card mx-auto">
+              <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testi-text">I started using at 17 to fit in. By 22, I had lost my job, family and self-respect. The rehabilitation centre gave me back my life. Today I am 4 years clean and I work as a counsellor helping others escape the same trap.</p>
+              <div class="testi-author">
+                <div class="testi-avatar">A</div>
+                <div>
+                  <div class="testi-name">Arjun S.</div>
+                  <div class="testi-role">Recovery Counsellor, Mumbai</div>
+                </div>
+              </div>
+              <div class="testi-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testi-card mx-auto">
+              <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testi-text">My son's addiction tore our family apart for 6 painful years. When he finally accepted help and went through the programme, it was like getting him back from the dead. Awareness campaigns like this one saved his life and and ours.</p>
+              <div class="testi-author">
+                <div class="testi-avatar" style="background:var(--danger)">P</div>
+                <div>
+                  <div class="testi-name">Priya M.</div>
+                  <div class="testi-role">Mother & Awareness Volunteer, Pune</div>
+                </div>
+              </div>
+              <div class="testi-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testi-card mx-auto">
+              <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testi-text">A peer educator in school showed me what drugs really do. That one honest conversation stopped me from accepting a joint at a party. I went on to complete my engineering degree and now run a startup. That "no" changed everything.</p>
+              <div class="testi-author">
+                <div class="testi-avatar" style="background:var(--warning)">R</div>
+                <div>
+                  <div class="testi-name">Rahul K.</div>
+                  <div class="testi-role">Entrepreneur, Bengaluru</div>
+                </div>
+              </div>
+              <div class="testi-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <div class="testi-card mx-auto">
+              <div class="testi-quote"><i class="fa-solid fa-quote-left"></i></div>
+              <p class="testi-text">I was a doctor who fell into prescription drug dependency after a personal loss. My colleagues noticed and stood by me. After 18 months of treatment I returned to practice, now specialising in addiction medicine. Shame keeps people silent; awareness sets them free.</p>
+              <div class="testi-author">
+                <div class="testi-avatar" style="background:#16a34a">D</div>
+                <div>
+                  <div class="testi-name">Dr. Sunita R.</div>
+                  <div class="testi-role">Addiction Medicine Specialist, Delhi</div>
+                </div>
+              </div>
+              <div class="testi-stars">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+          </div>
+
+        </div>
+        <button class="carousel-control-prev testi-control testi-prev" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="prev">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button class="carousel-control-next testi-control testi-next" type="button" data-bs-target="#testimonialCarousel" data-bs-slide="next">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+        <div class="carousel-indicators testi-dots">
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="0" class="active"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="1"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="2"></button>
+          <button type="button" data-bs-target="#testimonialCarousel" data-bs-slide-to="3"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       HELP & SUPPORT
+  ============================================================ -->
+  <section class="section-help" id="help">
+    <div class="help-overlay"></div>
+    <div class="container position-relative">
+      <div class="row align-items-center">
+        <div class="col-lg-6 text-white reveal-left">
+          <span class="section-tag" style="color:#ffd700">YOU ARE NOT ALONE</span>
+          <h2 class="section-title mt-2 text-white">Need Help <span class="text-warning">Right Now?</span></h2>
+          <p class="help-body">Reaching out is the bravest thing you can do. Confidential, free and available 24/7 and help is just a call away.</p>
+          <div class="helpline-cards mt-4">
+            <div class="helpline-item">
+              <i class="fa-solid fa-phone-volume text-warning fa-2x"></i>
+              <div>
+                <div class="helpline-label">National Drug Helpline (India)</div>
+                <div class="helpline-num">1800-11-0031</div>
+              </div>
+            </div>
+            <div class="helpline-item">
+              <i class="fa-solid fa-phone-volume text-danger fa-2x"></i>
+              <div>
+                <div class="helpline-label">iCall and Mental Health Support</div>
+                <div class="helpline-num">9152987821</div>
+              </div>
+            </div>
+            <div class="helpline-item">
+              <i class="fa-solid fa-hospital text-warning fa-2x"></i>
+              <div>
+                <div class="helpline-label">NIMHANS Crisis Line</div>
+                <div class="helpline-num">080-46110007</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-6 text-center reveal-right mt-5 mt-lg-0">
+          <div class="help-cta-card">
+            <i class="fa-solid fa-life-ring fa-4x text-danger mb-4"></i>
+            <h3 class="text-white mb-3">Take the First Step</h3>
+            <p class="text-muted mb-4">Recovery is possible. Thousands have walked this path and come out stronger. You deserve a life free from addiction.</p>
+            <a href="tel:18001100031" class="btn btn-hero-primary btn-lg w-100 mb-3">
+              <i class="fa-solid fa-phone me-2"></i>Call Helpline Now
+            </a>
+            <a href="#contact" class="btn btn-hero-outline btn-lg w-100">
+              <i class="fa-solid fa-envelope me-2"></i>Send a Message
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DRUG TYPES AWARENESS (BONUS)
+  ============================================================ -->
+  <section class="section-dark" id="types">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">KNOW THE ENEMY</span>
+        <h2 class="section-title">Common <span class="text-danger">Substances</span> to Avoid</h2>
+        <div class="title-divider"></div>
+      </div>
+      <div class="row g-3 mt-3">
+        <div class="col-6 col-md-4 col-lg-2 reveal-up" style="animation-delay:.05s">
+          <div class="drug-pill">
+            <i class="fa-solid fa-wine-bottle"></i>
+            <span>Alcohol</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 reveal-up" style="animation-delay:.1s">
+          <div class="drug-pill">
+            <i class="fa-solid fa-smoking"></i>
+            <span>Tobacco</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 reveal-up" style="animation-delay:.15s">
+          <div class="drug-pill danger">
+            <i class="fa-solid fa-pills"></i>
+            <span>Opioids</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 reveal-up" style="animation-delay:.2s">
+          <div class="drug-pill danger">
+            <i class="fa-solid fa-capsules"></i>
+            <span>Cocaine</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 reveal-up" style="animation-delay:.25s">
+          <div class="drug-pill">
+            <i class="fa-solid fa-leaf"></i>
+            <span>Cannabis</span>
+          </div>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2 reveal-up" style="animation-delay:.3s">
+          <div class="drug-pill danger">
+            <i class="fa-solid fa-syringe"></i>
+            <span>Heroin</span>
+          </div>
+        </div>
+      </div>
+      <p class="text-center text-muted mt-4 reveal-up">All of the above carry serious risk of addiction, health deterioration, and death.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT SECTION
+  ============================================================ -->
+  <section class="section-mid" id="contact">
+    <div class="container">
+      <div class="section-header text-center reveal-up">
+        <span class="section-tag">REACH US</span>
+        <h2 class="section-title">Get in <span class="text-accent">Touch</span></h2>
+        <div class="title-divider"></div>
+      </div>
+      <div class="row g-5 mt-2 align-items-start">
+        <div class="col-lg-5 reveal-left">
+          <h4 class="text-white mb-4">We're Here to Help</h4>
+          <div class="contact-info-item">
+            <i class="fa-solid fa-envelope text-warning"></i>
+            <span>awareness@drugfree.in</span>
+          </div>
+          <div class="contact-info-item">
+            <i class="fa-solid fa-phone text-warning"></i>
+            <span>+91 1800-11-0031</span>
+          </div>
+          <div class="contact-info-item">
+            <i class="fa-solid fa-location-dot text-warning"></i>
+            <span>National Awareness Centre, New Delhi, India</span>
+          </div>
+          <div class="contact-social mt-4">
+            <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-7 reveal-right">
+          <form id="contactForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label ">Full Name *</label>
+                <input type="text" class="form-control contact-input" id="fname" placeholder="Your full name"/>
+                <div class="invalid-msg" id="fnameErr">Please enter your name.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label ">Email Address *</label>
+                <input type="email" class="form-control contact-input" id="femail" placeholder="your@email.com"/>
+                <div class="invalid-msg" id="femailErr">Please enter a valid email.</div>
+              </div>
+              <div class="col-12">
+                <label class="form-label ">Subject</label>
+                <select class="form-select contact-input" id="fsubject">
+                  <option value="">Select a topic</option>
+                  <option>Need Help / Support</option>
+                  <option>Report a Case</option>
+                  <option>Volunteer / Awareness</option>
+                  <option>General Inquiry</option>
+                </select>
+              </div>
+              <div class="col-12">
+                <label class="form-label ">Message *</label>
+                <textarea class="form-control contact-input" id="fmessage" rows="5" placeholder="Write your message here."></textarea>
+                <div class="invalid-msg" id="fmessageErr">Please enter a message.</div>
+              </div>
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="fconfidential"/>
+                  <label class="form-check-label " for="fconfidential">I understand my message is confidential and handled with care.</label>
+                </div>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-hero-primary w-100 btn-lg" id="submitBtn">
+                  Send Message &nbsp;<i class="fa-solid fa-paper-plane"></i>
+                </button>
+                <div id="formSuccess" class="form-success-msg d-none mt-3">
+                  <i class="fa-solid fa-circle-check me-2"></i> Thank you! Your message has been sent. We'll respond within 24 hours.
+                </div>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4 py-5">
+        <div class="col-lg-4">
+          <div class="footer-brand mb-3">
+            <i class="fa-solid fa-ribbon me-2"></i>AWARE<span>NESS</span>
+          </div>
+          <p class="footer-about">A national initiative to educate, empower, and protect communities from the devastating effects of drug abuse. Together we can build a drug-free India.</p>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h6 class="footer-heading">NAVIGATE</h6>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#effects">Effects</a></li>
+            <li><a href="#prevention">Prevention</a></li>
+            <li><a href="#help">Help</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h6 class="footer-heading">HELPLINES</h6>
+          <ul class="footer-links">
+            <li><i class="fa-solid fa-phone me-2 text-warning"></i>1800-11-0031 (Free)</li>
+            <li><i class="fa-solid fa-phone me-2 text-danger"></i>9152987821 (iCall)</li>
+            <li><i class="fa-solid fa-phone me-2 text-warning"></i>080-46110007 (NIMHANS)</li>
+            <li><i class="fa-solid fa-phone me-2 text-danger"></i>100 (Police Emergency)</li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h6 class="footer-heading">FOLLOW US</h6>
+          <div class="footer-social">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+          <div class="footer-pledge mt-4">
+            <button class="btn btn-pledge" id="pledgeBtn">
+              Take the Pledge &nbsp;<i class="fa-solid fa-hand-peace"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Anti-Drug Awareness Campaign. All rights reserved.</span>
+        <span>Made with <i class="fa-solid fa-heart text-danger"></i> for a Drug-Free India</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="backToTop" title="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Pledge Toast -->
+  <div class="pledge-toast" id="pledgeToast">
+    <i class="fa-solid fa-hand-peace text-warning me-2"></i>
+    <strong>Thank you for taking the pledge!</strong> You are a champion of change.
+    <button class="toast-close" onclick="document.getElementById('pledgeToast').classList.remove('show')">Ã—</button>
+  </div>
+
+  <!-- Bootstrap 5 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
