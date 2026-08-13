@@ -1,0 +1,654 @@
+/* =========================================================
+   SREC ANTI-DRUG CLUB — AWARENESS MODULE
+   ========================================================= */
+
+:root {
+    --bg: #f5f7fb;
+    --surface: #ffffff;
+    --text: #172033;
+    --muted: #687386;
+    --primary: #176b87;
+    --primary-dark: #0d4d63;
+    --accent: #2aa889;
+    --border: #e4e9f0;
+    --shadow: 0 18px 45px rgba(23, 32, 51, 0.10);
+    --radius: 22px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.awareness-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 18px clamp(20px, 5vw, 80px);
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--border);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: #e5f4f5;
+    font-size: 24px;
+}
+
+.brand h1 {
+    font-size: 1rem;
+    line-height: 1.2;
+}
+
+.brand p {
+    color: var(--muted);
+    font-size: 0.78rem;
+}
+
+.home-btn {
+    text-decoration: none;
+    color: var(--primary);
+    border: 1px solid #c9dce3;
+    padding: 10px 17px;
+    border-radius: 999px;
+    font-weight: 700;
+    transition: 0.25s ease;
+}
+
+.home-btn:hover {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.hero {
+    min-height: 650px;
+    padding: 90px clamp(20px, 7vw, 110px);
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(280px, 0.7fr);
+    align-items: center;
+    gap: 60px;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(42, 168, 137, 0.18), transparent 30%),
+        radial-gradient(circle at 15% 80%, rgba(23, 107, 135, 0.12), transparent 35%),
+        #f8fbfc;
+}
+
+.eyebrow,
+.section-label {
+    display: inline-block;
+    color: var(--primary);
+    font-size: 0.76rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    max-width: 850px;
+    font-size: clamp(2.8rem, 6vw, 5.5rem);
+    line-height: 0.98;
+    letter-spacing: -0.055em;
+}
+
+.hero h2 span {
+    display: block;
+    color: var(--primary);
+}
+
+.hero-content > p {
+    max-width: 680px;
+    margin: 28px 0;
+    color: var(--muted);
+    font-size: 1.08rem;
+}
+
+.primary-btn {
+    display: inline-flex;
+    align-items: center;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 999px;
+    background: var(--primary);
+    color: white;
+    font-weight: 800;
+    box-shadow: 0 10px 25px rgba(23, 107, 135, 0.22);
+    transition: 0.25s ease;
+}
+
+.primary-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-3px);
+}
+
+.hero-card {
+    padding: 42px;
+    background: rgba(255, 255, 255, 0.8);
+    border: 1px solid var(--border);
+    border-radius: 32px;
+    box-shadow: var(--shadow);
+}
+
+.shield {
+    width: 75px;
+    height: 75px;
+    display: grid;
+    place-items: center;
+    border-radius: 24px;
+    background: #e4f4ef;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.hero-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.hero-card p {
+    color: var(--muted);
+}
+
+/* =========================================================
+   GENERAL SECTIONS
+   ========================================================= */
+
+.section {
+    padding: 100px clamp(20px, 7vw, 110px);
+}
+
+.section-heading {
+    max-width: 760px;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+/* =========================================================
+   INFORMATION CARDS
+   ========================================================= */
+
+.awareness-section {
+    background: white;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.info-card {
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--surface);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow);
+}
+
+.card-icon {
+    display: block;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.info-card h3 {
+    margin-bottom: 10px;
+}
+
+.info-card p {
+    color: var(--muted);
+}
+
+/* =========================================================
+   DRUG CATEGORY CARDS
+   ========================================================= */
+
+.types-section {
+    background: var(--bg);
+}
+
+.drug-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.drug-card {
+    position: relative;
+    text-align: left;
+    border: 1px solid var(--border);
+    background: white;
+    border-radius: var(--radius);
+    padding: 30px;
+    min-height: 300px;
+    cursor: pointer;
+    color: var(--text);
+    font: inherit;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+.drug-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+    border-color: #b9d5dc;
+}
+
+.drug-number {
+    position: absolute;
+    top: 22px;
+    right: 25px;
+    color: #a4afbd;
+    font-size: 0.75rem;
+    font-weight: 800;
+}
+
+.drug-icon {
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 18px;
+    background: #eaf5f5;
+    font-size: 27px;
+    margin-bottom: 35px;
+}
+
+.drug-card h3 {
+    font-size: 1.35rem;
+    margin-bottom: 10px;
+}
+
+.drug-card p {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.learn-more {
+    display: block;
+    margin-top: 25px;
+    color: var(--primary);
+    font-weight: 800;
+    font-size: 0.85rem;
+}
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.modal {
+    position: fixed;
+    inset: 0;
+    z-index: 200;
+    display: none;
+    place-items: center;
+    padding: 20px;
+    background: rgba(12, 25, 35, 0.65);
+    backdrop-filter: blur(6px);
+}
+
+.modal.active {
+    display: grid;
+}
+
+.modal-content {
+    position: relative;
+    width: min(600px, 100%);
+    max-height: 90vh;
+    overflow-y: auto;
+    background: white;
+    border-radius: 28px;
+    padding: 45px;
+    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.2);
+    animation: modalIn 0.25s ease;
+}
+
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+.close-modal {
+    position: absolute;
+    top: 18px;
+    right: 20px;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: #eef1f5;
+    cursor: pointer;
+    font-size: 25px;
+    color: var(--text);
+}
+
+.modal-icon {
+    display: block;
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.modal-content h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.modal-content p {
+    color: var(--muted);
+}
+
+.modal-note {
+    margin-top: 25px;
+    padding: 17px;
+    border-radius: 14px;
+    background: #f0f7f5;
+    color: #405b55;
+    font-size: 0.9rem;
+}
+
+/* =========================================================
+   CLOSING SECTION
+   ========================================================= */
+
+.closing-section {
+    padding: 100px clamp(20px, 7vw, 110px);
+    background: var(--primary-dark);
+    color: white;
+}
+
+.closing-section .section-label {
+    color: #9ed7c8;
+}
+
+.closing-section h2 {
+    max-width: 750px;
+    font-size: clamp(2.3rem, 5vw, 4.5rem);
+    line-height: 1;
+    letter-spacing: -0.04em;
+    margin-bottom: 25px;
+}
+
+.closing-section p {
+    max-width: 650px;
+    color: #d6e5e8;
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN
+   ========================================================= */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 70px;
+    }
+
+    .drug-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .awareness-header {
+        padding: 14px 18px;
+    }
+
+    .brand h1 {
+        font-size: 0.88rem;
+    }
+
+    .brand p {
+        display: none;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 65px 20px;
+    }
+
+    .hero h2 {
+        font-size: 3rem;
+    }
+
+    .hero-card {
+        padding: 28px;
+    }
+
+    .section {
+        padding: 70px 20px;
+    }
+
+    .drug-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-content {
+        padding: 35px 25px;
+    }
+
+    .closing-section {
+        padding: 70px 20px;
+    }
+}
+/* =========================================================
+   CAUSES & WARNING SIGNS
+   ========================================================= */
+
+.causes-section {
+    background: #f8fbfc;
+}
+
+.causes-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.causes-panel,
+.warning-panel {
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 35px;
+    box-shadow: 0 8px 30px rgba(23, 32, 51, 0.05);
+}
+
+.panel-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.panel-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    border-radius: 16px;
+    background: #eaf5f5;
+    font-size: 25px;
+}
+
+.panel-heading h3 {
+    font-size: 1.35rem;
+    margin-bottom: 4px;
+}
+
+.panel-heading p {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.cause-list {
+    display: grid;
+    gap: 10px;
+}
+
+.cause-item {
+    display: flex;
+    gap: 18px;
+    padding: 18px;
+    border-radius: 16px;
+    transition: 0.25s ease;
+}
+
+.cause-item:hover {
+    background: #f3f8f9;
+    transform: translateX(4px);
+}
+
+.cause-item > span {
+    color: var(--primary);
+    font-size: 0.75rem;
+    font-weight: 900;
+    padding-top: 3px;
+}
+
+.cause-item h4 {
+    margin-bottom: 4px;
+}
+
+.cause-item p {
+    color: var(--muted);
+    font-size: 0.88rem;
+}
+
+.warning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.warning-card {
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    transition: 0.25s ease;
+}
+
+.warning-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(23, 32, 51, 0.08);
+}
+
+.warning-card > span {
+    display: block;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.warning-card h4 {
+    font-size: 0.98rem;
+    margin-bottom: 7px;
+}
+
+.warning-card p {
+    color: var(--muted);
+    font-size: 0.82rem;
+}
+
+.support-note {
+    margin-top: 25px;
+    padding: 20px 25px;
+    border-left: 4px solid var(--accent);
+    border-radius: 12px;
+    background: white;
+    color: var(--muted);
+    box-shadow: 0 5px 20px rgba(23, 32, 51, 0.04);
+}
+
+.support-note strong {
+    color: var(--text);
+}
+
+
+/* Responsive */
+
+@media (max-width: 850px) {
+
+    .causes-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .causes-panel,
+    .warning-panel {
+        padding: 25px;
+    }
+
+    .warning-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
