@@ -141,3 +141,24 @@ document.addEventListener("keydown", (event) => {
     }
 
 });
+/* =========================================================
+   EFFECTS ON HEALTH - EXPAND CARDS
+   ========================================================= */
+
+document.querySelectorAll(".health-toggle").forEach(function (button) {
+
+    button.addEventListener("click", function () {
+
+        const card = button.closest(".health-card");
+
+        card.classList.toggle("open");
+
+        if (card.classList.contains("open")) {
+            button.firstChild.textContent = "Show less ";
+        } else {
+            button.firstChild.textContent = "Learn more ";
+        }
+
+    });
+
+});
